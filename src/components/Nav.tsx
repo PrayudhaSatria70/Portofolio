@@ -73,13 +73,13 @@ export function Nav() {
           : "border-transparent bg-transparent"
       }`}
     >
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 md:px-6">
+      <div className="mx-auto flex max-w-6xl items-center justify-between gap-2 px-3 py-2.5 sm:gap-4 sm:px-4 sm:py-3 md:px-6">
         <a
           href="#top"
-          className="group hit-target inline-flex min-h-11 min-w-0 items-center gap-3 rounded-md px-1"
+          className="group hit-target inline-flex min-h-11 min-w-0 items-center gap-2 rounded-md px-1 sm:gap-3"
         >
-          <BrandMark className="h-10 w-10 shrink-0 transition group-hover:drop-shadow-[0_0_10px_rgba(209,36,31,0.45)]" />
-          <span className="truncate text-sm font-medium tracking-wide text-text group-hover:text-cyan">
+          <BrandMark className="h-9 w-9 shrink-0 transition group-hover:drop-shadow-[0_0_12px_rgba(56,189,248,0.45)] sm:h-10 sm:w-10" />
+          <span className="hidden truncate text-sm font-medium tracking-wide text-text group-hover:text-cyan sm:inline">
             {profile.shortName}
           </span>
         </a>
@@ -103,15 +103,15 @@ export function Nav() {
           })}
         </nav>
 
-        <div className="flex items-center gap-3">
+        <div className="flex shrink-0 items-center gap-1.5 sm:gap-3">
           <LanguageSwitcher />
           <button
             type="button"
-            className="hit-target inline-flex h-11 w-11 items-center justify-center rounded-md border border-line text-muted lg:hidden"
+            className="hit-target inline-flex h-9 w-9 items-center justify-center rounded-md border border-line text-muted sm:h-11 sm:w-11 lg:hidden"
             aria-label="Menu"
             onClick={() => setOpen((v) => !v)}
           >
-            <span className="font-mono text-xs">{open ? "CLS" : "MENU"}</span>
+            <span className="font-mono text-[10px] sm:text-xs">{open ? "CLS" : "MENU"}</span>
           </button>
         </div>
       </div>

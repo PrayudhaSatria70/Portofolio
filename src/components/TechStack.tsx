@@ -22,21 +22,21 @@ export function TechStack() {
   const { t } = useLanguage();
 
   return (
-    <section id="tech-stack" className="mx-auto max-w-6xl px-4 py-20 md:px-6">
+    <section id="tech-stack" className="mx-auto max-w-6xl px-4 py-14 md:px-6 md:py-20">
       <SectionHeading
         eyebrow={t.techStack.eyebrow}
         title={t.techStack.title}
         subtitle={t.techStack.subtitle}
       />
 
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="grid gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">
         {featuredTechStack.map((item, index) => {
           const iconUrl = techIconUrl(item);
           const description = t.techStack.items[item.id as keyof typeof t.techStack.items];
 
           return (
             <ContentCard key={item.id} delay={index * 0.03}>
-              <div className="flex items-start gap-3">
+              <div className="flex min-w-0 items-start gap-3">
                 <div
                   className={`mt-0.5 flex shrink-0 items-center justify-center overflow-hidden rounded-md border border-line/80 ${
                     item.localIcon
@@ -63,9 +63,13 @@ export function TechStack() {
                     <FallbackGlyph item={item} />
                   )}
                 </div>
-                <div className="min-w-0">
-                  <h3 className="text-base font-semibold text-text">{item.name}</h3>
-                  <p className="mt-1.5 text-sm leading-relaxed text-muted">{description}</p>
+                <div className="min-w-0 flex-1">
+                  <h3 className="text-sm font-semibold break-words text-text sm:text-base">
+                    {item.name}
+                  </h3>
+                  <p className="mt-1.5 text-sm leading-relaxed break-words text-muted">
+                    {description}
+                  </p>
                 </div>
               </div>
             </ContentCard>

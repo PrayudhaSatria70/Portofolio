@@ -9,7 +9,7 @@ export function Contact() {
   const { t } = useLanguage();
 
   return (
-    <section id="contact" className="mx-auto max-w-6xl px-4 py-20 md:px-6">
+    <section id="contact" className="mx-auto max-w-6xl px-4 py-14 md:px-6 md:py-20">
       <SectionHeading
         eyebrow={t.contact.eyebrow}
         title={t.contact.title}

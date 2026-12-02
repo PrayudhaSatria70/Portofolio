@@ -23,6 +23,12 @@ const zh: Dictionary = {
     cvId: "印尼语",
     cvJa: "日语",
     cvZh: "中文",
+    downloadPortfolio: "下载作品集 PDF",
+    portfolioPdf: "作品集 PDF",
+    portfolioEn: "英语",
+    portfolioId: "印尼语",
+    portfolioJa: "日语",
+    portfolioZh: "中文",
     scroll: "向下查看作品",
   },
   techStack: {

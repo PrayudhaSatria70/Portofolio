@@ -21,6 +21,12 @@ export type Dictionary = {
     cvId: string;
     cvJa: string;
     cvZh: string;
+    downloadPortfolio: string;
+    portfolioPdf: string;
+    portfolioEn: string;
+    portfolioId: string;
+    portfolioJa: string;
+    portfolioZh: string;
     scroll: string;
   };
   techStack: {

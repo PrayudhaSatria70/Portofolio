@@ -23,6 +23,12 @@ const en: Dictionary = {
     cvId: "Indonesian",
     cvJa: "Japanese",
     cvZh: "Chinese",
+    downloadPortfolio: "Download Portfolio PDF",
+    portfolioPdf: "Portfolio PDF",
+    portfolioEn: "English",
+    portfolioId: "Indonesian",
+    portfolioJa: "Japanese",
+    portfolioZh: "Chinese",
     scroll: "Explore the work below",
   },
   techStack: {

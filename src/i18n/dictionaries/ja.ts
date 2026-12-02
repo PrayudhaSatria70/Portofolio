@@ -23,6 +23,12 @@ const ja: Dictionary = {
     cvId: "インドネシア語",
     cvJa: "日本語",
     cvZh: "中国語",
+    downloadPortfolio: "ポートフォリオPDFをダウンロード",
+    portfolioPdf: "ポートフォリオPDF",
+    portfolioEn: "英語",
+    portfolioId: "インドネシア語",
+    portfolioJa: "日本語",
+    portfolioZh: "中国語",
     scroll: "下記の実績を見る",
   },
   techStack: {

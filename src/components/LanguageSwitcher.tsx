@@ -16,7 +16,7 @@ export function LanguageSwitcher() {
 
   return (
     <div
-      className="inline-flex items-center gap-1.5 rounded-md border border-cyan/25 bg-bg-elevated/80 p-1.5 font-mono text-sm"
+      className="inline-flex items-center gap-0.5 rounded-md border border-cyan/25 bg-bg-elevated/80 p-1 font-mono text-xs sm:gap-1.5 sm:p-1.5 sm:text-sm"
       role="group"
       aria-label="Language"
     >
@@ -27,7 +27,7 @@ export function LanguageSwitcher() {
             key={code}
             type="button"
             onClick={() => setLocale(code)}
-            className={`hit-target min-h-11 min-w-11 rounded-md px-3 transition ${
+            className={`hit-target min-h-9 min-w-9 rounded-md px-2 transition sm:min-h-11 sm:min-w-11 sm:px-3 ${
               active
                 ? "bg-cyan/20 text-cyan"
                 : "text-muted hover:bg-white/5 hover:text-text"

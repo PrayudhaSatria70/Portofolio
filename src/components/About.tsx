@@ -8,7 +8,7 @@ export function About() {
   const { t } = useLanguage();
 
   return (
-    <section id="about" className="mx-auto max-w-6xl px-4 py-20 md:px-6">
+    <section id="about" className="mx-auto max-w-6xl px-4 py-14 md:px-6 md:py-20">
       <SectionHeading
         eyebrow={t.about.eyebrow}
         title={t.about.title}

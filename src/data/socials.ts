@@ -17,6 +17,13 @@ export const cvFiles = {
   zh: "/cv/Muhamad_Sandhy_Satria_Prayudha_CV_ZH.pdf",
 } as const;
 
+export const portfolioPdfFiles = {
+  en: "/portfolio/Muhamad_Sandhy_Satria_Prayudha_Portfolio_EN.pdf",
+  id: "/portfolio/Muhamad_Sandhy_Satria_Prayudha_Portfolio_ID.pdf",
+  ja: "/portfolio/Muhamad_Sandhy_Satria_Prayudha_Portfolio_JA.pdf",
+  zh: "/portfolio/Muhamad_Sandhy_Satria_Prayudha_Portfolio_ZH.pdf",
+} as const;
+
 export const profile = {
   fullName: "Muhamad Sandhy Satria Prayudha",
   shortName: "M.S. Satria Prayudha",

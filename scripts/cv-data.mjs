@@ -89,11 +89,11 @@ export const cvByLocale = {
     ],
     skills: {
       technical:
-        "Technical: Frontend and backend development fundamentals; full-stack web development.",
+        "Technical: Frontend/backend fundamentals (HTML, CSS, JavaScript, React, Vite, Next.js, Nest.js, Tailwind); SQL/SQLite/PostgreSQL; Python scripting; Linux/Ubuntu/Docker basics.",
       tools:
-        "Tools & Technologies: HTML, CSS, Next.js, NestJS, Tailwind CSS, REST APIs, Git (basic), Linux (basic), networking fundamentals, Microsoft Office (basic).",
+        "Tools & Technologies: REST APIs, Git (basic), networking fundamentals, cybersecurity basics, Burp Suite (basic), n8n automation, Microsoft Office (basic).",
       professional:
-        "Professional: Leadership, teamwork, planning, organizing, flexibility, communication, negotiation, responsibility, and motivation.",
+        "Professional: Continuous learning, analytical thinking, attention to detail, clear communication, teamwork, structured planning, problem solving, documentation discipline, and adaptability.",
     },
   },
   id: {
@@ -186,11 +186,11 @@ export const cvByLocale = {
     ],
     skills: {
       technical:
-        "Teknis: Dasar pengembangan frontend dan backend; pengembangan web full-stack.",
+        "Teknis: Dasar frontend/backend (HTML, CSS, JavaScript, React, Vite, Next.js, Nest.js, Tailwind); SQL/SQLite/PostgreSQL; skrip Python; dasar Linux/Ubuntu/Docker.",
       tools:
-        "Tools & Teknologi: HTML, CSS, Next.js, NestJS, Tailwind CSS, REST APIs, Git (dasar), Linux (dasar), dasar jaringan, Microsoft Office (dasar).",
+        "Tools & Teknologi: REST APIs, Git (dasar), dasar jaringan, dasar cybersecurity, Burp Suite (dasar), otomasi n8n, Microsoft Office (dasar).",
       professional:
-        "Profesional: Kepemimpinan, kerja tim, perencanaan, organisasi, fleksibilitas, komunikasi, negosiasi, tanggung jawab, dan motivasi.",
+        "Profesional: Continuous learning, berpikir analitis, attention to detail, komunikasi jelas, kolaborasi tim, perencanaan terstruktur, problem solving, disiplin dokumentasi, dan adaptabilitas.",
     },
   },
   ja: {
@@ -279,11 +279,11 @@ export const cvByLocale = {
     ],
     skills: {
       technical:
-        "技術：フロントエンドおよびバックエンド開発の基礎、フルスタックWeb開発。",
+        "技術：フロント/バック基礎（HTML、CSS、JavaScript、React、Vite、Next.js、Nest.js、Tailwind）、SQL/SQLite/PostgreSQL、Pythonスクリプト、Linux/Ubuntu/Docker基礎。",
       tools:
-        "ツールと技術：HTML、CSS、Next.js、NestJS、Tailwind CSS、REST APIs、Git（基礎）、Linux（基礎）、ネットワーク基礎、Microsoft Office（基礎）。",
+        "ツールと技術：REST APIs、Git（基礎）、ネットワーク基礎、サイバーセキュリティ基礎、Burp Suite（基礎）、n8n自動化、Microsoft Office（基礎）。",
       professional:
-        "プロフェッショナル：リーダーシップ、チームワーク、計画、組織、柔軟性、コミュニケーション、交渉、責任感、モチベーション。",
+        "プロフェッショナル：継続学習、分析的思考、細部への注意、明確なコミュニケーション、チーム協働、構造的計画、問題解決、文書化の習慣、適応力。",
     },
   },
   zh: {
@@ -371,11 +371,12 @@ export const cvByLocale = {
       { school: "SDN 07 Sudirman Kariango", period: "2004–2011" },
     ],
     skills: {
-      technical: "技术：前端与后端开发基础；全栈 Web 开发。",
+      technical:
+        "技术：前后端基础（HTML、CSS、JavaScript、React、Vite、Next.js、Nest.js、Tailwind）；SQL/SQLite/PostgreSQL；Python 脚本；Linux/Ubuntu/Docker 基础。",
       tools:
-        "工具与技术：HTML、CSS、Next.js、NestJS、Tailwind CSS、REST APIs、Git（基础）、Linux（基础）、网络基础、网络安全基础、Microsoft Office（基础）。",
+        "工具与技术：REST APIs、Git（基础）、网络基础、网络安全基础、Burp Suite（基础）、n8n 自动化、Microsoft Office（基础）。",
       professional:
-        "职业素养：领导力、团队合作、规划、组织、灵活性、沟通、谈判、责任感与积极性。",
+        "职业素养：持续学习、分析思维、注重细节、清晰沟通、团队协作、结构化规划、问题解决、文档习惯与适应力。",
     },
   },
 };

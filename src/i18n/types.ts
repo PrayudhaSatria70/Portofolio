@@ -23,6 +23,32 @@ export type Dictionary = {
     cvZh: string;
     scroll: string;
   };
+  techStack: {
+    eyebrow: string;
+    title: string;
+    subtitle: string;
+    items: Record<
+      | "html"
+      | "css"
+      | "javascript"
+      | "react"
+      | "vite"
+      | "nextjs"
+      | "nestjs"
+      | "tailwind"
+      | "python"
+      | "sqlite"
+      | "sql"
+      | "postgres"
+      | "linux"
+      | "ubuntu"
+      | "docker"
+      | "burpsuite"
+      | "n8n"
+      | "networking",
+      string
+    >;
+  };
   projects: {
     eyebrow: string;
     title: string;

@@ -78,7 +78,7 @@ export function Nav() {
           href="#top"
           className="group hit-target inline-flex min-h-11 min-w-0 items-center gap-3 rounded-md px-1"
         >
-          <BrandMark className="h-10 w-10 shrink-0 transition group-hover:drop-shadow-[0_0_8px_rgba(45,226,197,0.35)]" />
+          <BrandMark className="h-10 w-10 shrink-0 transition group-hover:drop-shadow-[0_0_10px_rgba(209,36,31,0.45)]" />
           <span className="truncate text-sm font-medium tracking-wide text-text group-hover:text-cyan">
             {profile.shortName}
           </span>

@@ -8,6 +8,7 @@ import { Hero } from "@/components/Hero";
 import { HowIWork } from "@/components/HowIWork";
 import { Nav } from "@/components/Nav";
 import { Projects } from "@/components/Projects";
+import { TechStack } from "@/components/TechStack";
 
 export default function Home() {
   return (
@@ -16,6 +17,7 @@ export default function Home() {
       <Nav />
       <main>
         <Hero />
+        <TechStack />
         <Projects />
         <HowIWork />
         <Experience />

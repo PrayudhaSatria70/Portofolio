@@ -20,9 +20,9 @@ export const metadata: Metadata = {
     "Information Systems student and technology professional focused on fullstack web development and cybersecurity analysis.",
   applicationName: "M.S. Satria Prayudha Portfolio",
   icons: {
-    icon: [{ url: "/brand/logo-mark.svg", type: "image/svg+xml" }],
-    shortcut: ["/brand/logo-mark.svg"],
-    apple: [{ url: "/brand/logo-mark.svg" }],
+    icon: [{ url: "/brand/logo.png", type: "image/png" }],
+    shortcut: ["/brand/logo.png"],
+    apple: [{ url: "/brand/logo.png" }],
   },
 };
 

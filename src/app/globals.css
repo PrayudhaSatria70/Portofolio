@@ -1,0 +1,248 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #05080f;
+  --color-bg-elevated: #0a1220;
+  --color-panel: #0d1829;
+  --color-line: #16304a;
+  --color-muted: #8fa3b8;
+  --color-text: #e8f1f8;
+  --color-cyan: #2de2c5;
+  --color-cyan-dim: #1a9e8c;
+  --color-teal: #14b8a6;
+  --color-signal: #7dd3fc;
+  --color-warn: #fbbf24;
+  --font-sans: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-ibm-plex-mono), ui-monospace, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  min-height: 100vh;
+}
+
+::selection {
+  background: color-mix(in oklab, var(--color-cyan) 35%, transparent);
+  color: white;
+}
+
+.scanline {
+  pointer-events: none;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(0, 0, 0, 0.08) 2px,
+    rgba(0, 0, 0, 0.08) 4px
+  );
+}
+
+.map-grid {
+  background-image:
+    linear-gradient(rgba(45, 226, 197, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(45, 226, 197, 0.05) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.terminal-border {
+  border: 1px solid color-mix(in oklab, var(--color-cyan) 25%, transparent);
+  box-shadow: inset 0 0 0 1px rgba(20, 184, 166, 0.08);
+}
+
+/* Fitts’s Law: keep interactive targets comfortably large */
+.hit-target {
+  min-height: 44px;
+}
+
+.content-card:hover {
+  border-color: color-mix(in oklab, var(--color-cyan) 55%, transparent);
+  background-color: color-mix(in oklab, var(--color-panel) 88%, #123447);
+  box-shadow:
+    0 0 0 1px color-mix(in oklab, var(--color-cyan) 28%, transparent),
+    0 12px 36px rgba(8, 24, 40, 0.55),
+    0 0 28px rgba(45, 226, 197, 0.12);
+}
+
+@keyframes pulse-node {
+  0%,
+  100% {
+    opacity: 0.45;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.25);
+  }
+}
+
+@keyframes dash-flow {
+  to {
+    stroke-dashoffset: -40;
+  }
+}
+
+@keyframes code-rain {
+  0% {
+    transform: translateY(-20%);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.35;
+  }
+  90% {
+    opacity: 0.35;
+  }
+  100% {
+    transform: translateY(120%);
+    opacity: 0;
+  }
+}
+
+.animate-pulse-node {
+  animation: pulse-node 2.4s ease-in-out infinite;
+}
+
+.animate-dash-flow {
+  animation: dash-flow 1.8s linear infinite;
+}
+
+.animate-code-rain {
+  animation: code-rain 8s linear infinite;
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 38s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+.world-map-frame {
+  filter: drop-shadow(0 0 24px rgba(15, 23, 42, 0.45));
+}
+
+.world-map-image {
+  filter: contrast(1.15) saturate(0.85) brightness(1.05);
+}
+
+.city-label {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.04em;
+  pointer-events: none;
+  user-select: none;
+}
+
+.floating-snippet {
+  position: absolute;
+  max-width: min(26vw, 260px);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-family: var(--font-mono);
+  letter-spacing: 0.03em;
+  pointer-events: none;
+  user-select: none;
+  filter: blur(0.12px);
+  text-shadow: 0 0 10px rgba(148, 163, 184, 0.22);
+}
+
+.floating-snippet--code {
+  color: rgba(226, 232, 240, 0.78);
+}
+
+.floating-snippet--network {
+  color: rgba(147, 197, 253, 0.76);
+}
+
+.floating-snippet--cyber {
+  color: rgba(252, 211, 77, 0.74);
+}
+
+.text-scrim {
+  display: inline-block;
+  width: fit-content;
+  max-width: 100%;
+  padding: 0.85rem 1rem;
+  border-radius: 0.75rem;
+  background: linear-gradient(
+    135deg,
+    color-mix(in oklab, var(--color-bg) 82%, transparent) 0%,
+    color-mix(in oklab, var(--color-bg-elevated) 62%, transparent) 48%,
+    transparent 100%
+  );
+  backdrop-filter: blur(2px);
+}
+
+.text-scrim-block {
+  display: block;
+  width: 100%;
+  max-width: 48rem;
+  padding: 1rem 1.15rem;
+  border-radius: 0.85rem;
+  background: linear-gradient(
+    120deg,
+    color-mix(in oklab, var(--color-bg) 84%, transparent) 0%,
+    color-mix(in oklab, var(--color-bg-elevated) 58%, transparent) 55%,
+    transparent 100%
+  );
+  backdrop-filter: blur(2px);
+}
+
+.attack-arc--red {
+  filter: drop-shadow(0 0 8px rgba(239, 68, 68, 0.7));
+}
+
+.attack-arc--blue {
+  filter: drop-shadow(0 0 8px rgba(59, 130, 246, 0.7));
+}
+
+.attack-packet {
+  filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.35));
+}
+
+.attack-hub circle:last-of-type {
+  filter: drop-shadow(0 0 3px rgba(148, 163, 184, 0.35));
+}
+
+.attack-hub-attacker circle:last-of-type {
+  filter: drop-shadow(0 0 10px rgba(239, 68, 68, 0.95));
+}
+
+.attack-hub-source circle:last-of-type {
+  filter: drop-shadow(0 0 10px rgba(59, 130, 246, 0.95));
+}
+
+.attack-hub-both circle:last-of-type {
+  filter: drop-shadow(0 0 10px rgba(239, 68, 68, 0.9));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee,
+  .animate-pulse-node,
+  .animate-dash-flow,
+  .animate-code-rain,
+  .floating-snippet {
+    animation: none;
+  }
+
+  .floating-snippet {
+    display: none;
+  }
+}
